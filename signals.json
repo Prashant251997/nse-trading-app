@@ -1,62 +1,20 @@
 {
-  "last_updated": "2026-12-01 20:02:01 UTC",
-  "total_signals": 4,
+  "last_updated": "2026-12-03 01:11:50 UTC",
+  "total_signals": 1,
   "signals": [
     {
-      "symbol": "INFY",
-      "price": 1176.7,
-      "change_pct": 3.06,
-      "vol_ratio": 5.96,
-      "turnover_cr": 7754.68,
-      "rsi_5m": 60.2,
-      "ema_200": 1163.62,
-      "stop_loss": 1172.96,
-      "target_1": 1182.31,
-      "target_2": 1186.05,
-      "day_high": 1194.7,
-      "day_low": 1122.7
-    },
-    {
-      "symbol": "POWERGRID",
-      "price": 271.55,
-      "change_pct": 4.22,
-      "vol_ratio": 5.84,
-      "turnover_cr": 1872.97,
-      "rsi_5m": 53.8,
-      "ema_200": 269.12,
-      "stop_loss": 270.79,
-      "target_1": 272.68,
-      "target_2": 273.44,
-      "day_high": 281.7,
-      "day_low": 260.1
-    },
-    {
-      "symbol": "HDFCBANK",
-      "price": 868.05,
-      "change_pct": 4.2,
-      "vol_ratio": 4.79,
-      "turnover_cr": 18403.65,
-      "rsi_5m": 44.2,
-      "ema_200": 787.27,
-      "stop_loss": 864.96,
-      "target_1": 872.68,
-      "target_2": 875.76,
-      "day_high": 874.9,
-      "day_low": 833.1
-    },
-    {
-      "symbol": "ITC",
-      "price": 308.25,
-      "change_pct": 2.41,
-      "vol_ratio": 4.39,
-      "turnover_cr": 3192.74,
-      "rsi_5m": 37.0,
-      "ema_200": 292.56,
-      "stop_loss": 307.57,
-      "target_1": 309.27,
-      "target_2": 309.95,
-      "day_high": 312.7,
-      "day_low": 300.9
+      "symbol": "KOTAKBANK",
+      "price": 519.35,
+      "change_pct": 2.19,
+      "vol_ratio": 4.26,
+      "turnover_cr": 4268.12,
+      "rsi_5m": 72.3,
+      "ema_200": 424.17,
+      "stop_loss": 518.15,
+      "target_1": 521.15,
+      "target_2": 522.35,
+      "day_high": 525.0,
+      "day_low": 499.95
     }
   ]
 }
