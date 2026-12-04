@@ -1,18 +1,32 @@
 {
-  "last_updated": "2026-12-03 01:11:50 UTC",
-  "total_signals": 1,
+  "last_updated": "2026-12-04 03:40:04 UTC",
+  "total_signals": 2,
   "signals": [
     {
+      "symbol": "MAHABANK",
+      "price": 97.67,
+      "change_pct": 3.57,
+      "vol_ratio": 4.43,
+      "turnover_cr": 963.9,
+      "rsi_5m": 40.9,
+      "ema_200": 79.42,
+      "stop_loss": 97.3,
+      "target_1": 98.23,
+      "target_2": 98.6,
+      "day_high": 101.42,
+      "day_low": 93.82
+    },
+    {
       "symbol": "KOTAKBANK",
-      "price": 519.35,
-      "change_pct": 2.19,
-      "vol_ratio": 4.26,
-      "turnover_cr": 4268.12,
-      "rsi_5m": 72.3,
-      "ema_200": 424.17,
-      "stop_loss": 518.15,
-      "target_1": 521.15,
-      "target_2": 522.35,
+      "price": 517.35,
+      "change_pct": 2.25,
+      "vol_ratio": 4.37,
+      "turnover_cr": 4299.25,
+      "rsi_5m": 63.6,
+      "ema_200": 426.1,
+      "stop_loss": 516.21,
+      "target_1": 519.06,
+      "target_2": 520.2,
       "day_high": 525.0,
       "day_low": 499.95
     }
