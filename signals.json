@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-18 15:31:01 UTC",
+  "last_updated": "2026-12-21 09:51:11 UTC",
   "total_signals": 1,
   "signals": [
     {
-      "symbol": "LT",
-      "price": 4344.0,
-      "change_pct": 4.13,
-      "vol_ratio": 5.8,
-      "turnover_cr": 4457.09,
-      "rsi_5m": 60.6,
-      "ema_200": 3977.09,
-      "stop_loss": 4337.63,
-      "target_1": 4353.56,
-      "target_2": 4359.94,
-      "day_high": 4358.1,
-      "day_low": 4151.6
+      "symbol": "SUNPHARMA",
+      "price": 2155.6,
+      "change_pct": 7.59,
+      "vol_ratio": 7.56,
+      "turnover_cr": 4573.5,
+      "rsi_5m": 48.1,
+      "ema_200": 1850.18,
+      "stop_loss": 2152.1,
+      "target_1": 2160.86,
+      "target_2": 2164.36,
+      "day_high": 2182.0,
+      "day_low": 1977.7
     }
   ]
 }
