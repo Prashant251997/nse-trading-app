@@ -1,20 +1,5 @@
 {
-  "last_updated": "2026-12-28 21:07:15 UTC",
-  "total_signals": 1,
-  "signals": [
-    {
-      "symbol": "TITAN",
-      "price": 4786.7,
-      "change_pct": 2.57,
-      "vol_ratio": 3.73,
-      "turnover_cr": 1976.32,
-      "rsi_5m": 69.7,
-      "ema_200": 4562.6,
-      "stop_loss": 4780.35,
-      "target_1": 4796.23,
-      "target_2": 4802.58,
-      "day_high": 4868.8,
-      "day_low": 4628.0
-    }
-  ]
+  "last_updated": "2026-12-29 10:10:08 UTC",
+  "total_signals": 0,
+  "signals": []
 }
