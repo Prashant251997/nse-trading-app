@@ -1,5 +1,34 @@
 {
-  "last_updated": "2026-12-29 17:55:58 UTC",
-  "total_signals": 0,
-  "signals": []
+  "last_updated": "2026-12-30 10:01:26 UTC",
+  "total_signals": 2,
+  "signals": [
+    {
+      "symbol": "BAJFINANCE",
+      "price": 1083.8,
+      "change_pct": 2.4,
+      "vol_ratio": 3.41,
+      "turnover_cr": 2129.72,
+      "rsi_5m": 56.9,
+      "ema_200": 1017.78,
+      "stop_loss": 1079.29,
+      "target_1": 1090.57,
+      "target_2": 1095.08,
+      "day_high": 1114.1,
+      "day_low": 1057.0
+    },
+    {
+      "symbol": "MAHABANK",
+      "price": 86.59,
+      "change_pct": 2.35,
+      "vol_ratio": 3.09,
+      "turnover_cr": 1025.11,
+      "rsi_5m": 36.2,
+      "ema_200": 82.32,
+      "stop_loss": 86.17,
+      "target_1": 87.22,
+      "target_2": 87.64,
+      "day_high": 90.34,
+      "day_low": 84.6
+    }
+  ]
 }
