@@ -1,5 +1,20 @@
 {
-  "last_updated": "2026-12-31 17:35:59 UTC",
-  "total_signals": 0,
-  "signals": []
+  "last_updated": "2027-01-01 10:24:46 UTC",
+  "total_signals": 1,
+  "signals": [
+    {
+      "symbol": "BAJFINANCE",
+      "price": 1105.0,
+      "change_pct": 2.75,
+      "vol_ratio": 3.27,
+      "turnover_cr": 2172.07,
+      "rsi_5m": 58.0,
+      "ema_200": 1018.44,
+      "stop_loss": 1101.35,
+      "target_1": 1110.48,
+      "target_2": 1114.13,
+      "day_high": 1114.1,
+      "day_low": 1064.5
+    }
+  ]
 }
